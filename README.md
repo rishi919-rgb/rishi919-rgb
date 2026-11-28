@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Full+Stack+%26+Systems+Engineer;FOSSASIA+Member+%7C+Open+Source+Architect;88%2B+Merged+PRs+Across+Open+Source;React+%7C+Node.js+%7C+Python+%7C+Vitest+%7C+C%2B%2B;Building+Scalable%2C+Reliable+%26+Well-Tested+Software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Full+Stack+%26+Systems+Engineer;FOSSASIA+Member+%7C+Open+Source+Architect;10%2B+Production+PRs+Merged+in+Apache+%26+FOSSASIA;React+%7C+Node.js+%7C+Python+%7C+Vitest+%7C+C%2B%2B;Building+Scalable%2C+Reliable+%26+Well-Tested+Software" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 
 - 🚀 **Core Engineering:** React, Node.js, Express, Python, MongoDB, TypeScript, C++, and Distributed Systems.
 - 🌐 **Open Source Leadership:** Official Member at **[FOSSASIA](https://github.com/fossasia)**; Active Contributor to **[Apache Software Foundation](https://github.com/apache)** and **[AOSSIE](https://github.com/AOSSIE-Org)**.
-- 🏆 **Track Record:** **88+ Merged PRs** across GitHub, including 10+ production-grade core merges in Apache and FOSSASIA, with an immaculate 100% CI pass record.
+- 🏆 **Track Record:** **10+ Production-Grade PRs Merged** across Apache Software Foundation and FOSSASIA (with 80+ total pull requests and contributions across GitHub ecosystems).
 - 🧪 **Testing & Quality Fanatic:** Specializing in exhaustive unit/integration testing (Vitest, Jest, Playwright) and bulletproof input validation.
 - ⚡ **Engineering Creed:** *Code that cannot be verified is code that cannot be trusted. Test deeply, design modularly, build to scale.*
 
