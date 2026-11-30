@@ -7,6 +7,9 @@
 </p>
 
 <p align="center">
+  <a href="https://rishikesh-singh.cv" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-rishikesh--singh.cv-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black" />
+  </a>
   <a href="https://github.com/rishi919-rgb">
     <img src="https://img.shields.io/badge/GitHub-rishi919--rgb-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -223,6 +226,9 @@ Here are select full-stack, AI, and systems engineering projects I have designed
 # 🤝 Connect & Collaborate
 
 <p align="center">
+  <a href="https://rishikesh-singh.cv" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-rishikesh--singh.cv-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+  </a>
   <a href="https://github.com/rishi919-rgb">
     <img src="https://img.shields.io/badge/GitHub-rishi919--rgb-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
